@@ -25,7 +25,8 @@ THEMES=(
   "ui-wireframe:Wireframe Theme - Blueprint sketch"
 )
 
-PACKAGES_DIR="/Users/luckyluke/Desktop/01_Active_Projects/testshad/design-system-hub/packages"
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+PACKAGES_DIR="$(cd -- "$SCRIPT_DIR/../packages" && pwd)"
 
 for entry in "${THEMES[@]}"; do
   THEME="${entry%%:*}"
